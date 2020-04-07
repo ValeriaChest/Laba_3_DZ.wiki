@@ -2,8 +2,7 @@
    Игра Troll-kvest
 
 
-
-Картинка из игры : 34567876543
+![](https://github.com/ValeriaChest/Laba_3_DZ/blob/master/34567876543.png?raw=true)
 
 
 1. [Описание Игры](https://github.com/ValeriaChest/Laba_3_DZ/wiki/Страница-2)
